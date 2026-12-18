@@ -5,6 +5,14 @@
 🔗 **Live demo:** https://earthwatch-ai.vercel.app/
 
 Built for the **NASA Space Apps Challenge 2026**.
+---
+<p align="center">
+  <a href="https://vercel.app" target="_blank" title="Click to open EarthWatch AI">
+    <img src="earthai.png" alt="EarthWatch AI 3D Globe Preview" width="100%">
+  </a>
+  <br>
+  <em>✦ <b><a href="https://vercel.app">Launch Live 3D Globe</a></b> — Real-time NASA satellite environmental risk monitor ✦</em>
+</p>
 
 ---
 
