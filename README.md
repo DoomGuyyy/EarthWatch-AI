@@ -68,3 +68,12 @@ This is a single static file. No install or build step is needed.
 ## Credits
 
 NASA POWER, NASA GIBS and MODIS data courtesy of NASA. Place search by OpenStreetMap contributors.
+
+## Acknowledgments
+
+* Built by [DoomGuyyy](https://github.com) for the NASA Space Apps Challenge 2026, with AI-assisted development.
+
+## License
+
+Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more details.
+
