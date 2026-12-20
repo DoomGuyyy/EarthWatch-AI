@@ -75,5 +75,5 @@ NASA POWER, NASA GIBS and MODIS data courtesy of NASA. Place search by OpenStree
 
 ## License
 
-Distributed under the **MIT License**. See [`LICENSE.txt`](LICENSE.txt) for more details.
+Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more details.
 
